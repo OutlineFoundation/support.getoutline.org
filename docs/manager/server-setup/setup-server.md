@@ -1,4 +1,4 @@
----
+amirmahdi---
 title: "How can I set up an Outline server?"
 sidebar_label: Set up a server
 ---
@@ -22,3 +22,4 @@ After downloading and installing Outline Manager, you can select to install an O
 
 ## Need more help?
 Check out our [outline server setup FAQs](/manager/server-setup/setup-faqs).
+amirmahdi 
